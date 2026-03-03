@@ -1,0 +1,5 @@
+{
+  "name": "TubeInsight",
+  "description": "Deep content analysis of YouTube videos focusing on story, substance, and key learnings using Gemini AI.",
+  "requestFramePermissions": []
+}
